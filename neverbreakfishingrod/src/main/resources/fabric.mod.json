@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "neverbreakfishingrod",
+  "version": "1.0.0+1.21.1",
+  "name": "Never Break Fishing Rod",
+  "description": "A lightweight Fabric mod that prevents fishing rods from taking durability damage.",
+  "authors": ["Arsonify"],
+  "contributors": [],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/Arsonify",
+    "sources": "https://github.com/DevArsonify/neverbreakfishingrod",
+    "issues": "https://github.com/DevArsonify/neverbreakfishingrod/issues"
+  },
+  "icon": "assets/neverbreakfishingrod/icon.png",
+  "entrypoints": {
+    "main": [
+      "com.neverbreakfishingrod.NeverBreakFishingRod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": ">=1.21.1",
+    "fabric-api": "*"
+  }
+}

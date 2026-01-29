@@ -1,0 +1,21 @@
+{
+  "minecraft:husbandry/fishy_business": {
+    "criteria": {
+      "pufferfish": "2026-01-28 22:47:20 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-01-28 22:46:52 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:forest": "2026-01-28 22:46:53 -0500"
+    },
+    "done": false
+  },
+  "DataVersion": 3955
+}
